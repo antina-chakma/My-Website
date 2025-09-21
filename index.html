@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,18 +8,32 @@
     <!-- <link rel="stylesheet" href="/style.css"> -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <style>
-        ul{
+        ul {
             padding: 8px 12px;
             border-radius: 5px;
         }
-       ul li:hover{
-          color: rgb(212, 64, 212);
-          background-color: rgb(194, 213, 232);
-       }
+
+        ul li:hover {
+            color: rgb(212, 64, 212);
+            background-color: rgb(194, 213, 232);
+        }
+        .btn1{
+            padding: 10px 16px;
+            background-color: rgb(214, 75, 214);
+            color: white;
+            font-weight: 700;
+            border-radius: 5px;
+            transition: all .2s ease-in-out;
+        }
+        .btn1:hover{
+            background-color: rgb(214, 75, 214);
+            transform: scale(1.05);
+        }
     </style>
 </head>
+
 <body>
-    <nav class="bg-slate-50 flex items-center justify-around py-5 shadow-md">
+    <nav class="bg-slate-50 fixed w-full flex items-center justify-around py-5 shadow-md">
         <div class="flex gap-3 items-center">
             <h2 class="text-xl font-semibold text-white bg-purple-500 px-4 py-2 rounded-full">A</h2>
             <h1 class="text-3xl font-semibold">Antina</h1>
@@ -31,5 +46,17 @@
             <li><a href="">Services</a></li>
         </ul>
     </nav>
+    <!-- header section -->
+    <header class="h-screen flex items-center mx-40 justify-around">
+        <div class="w-1/2">
+            <div>
+                <h1  class="text-4xl font-bold text-slate-800">Hello, I'm Antina</h1>
+                <p class="my-5">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Error nobis officiis atque. Delectus, abperspiciatis eveniet eum, ad fuga dolore rerum dolorum obcaecati, cupiditate ex.</p>
+                <button class="btn1">Say Hello</button>
+            </div>
+            <div></div>
+        </div>
+        <img class="w-80 bg-white" src="/antinachak.JPG" alt="">
+    </header>
 </body>
 </html>
