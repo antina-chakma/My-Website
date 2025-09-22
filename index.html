@@ -7,6 +7,9 @@
     <title>Document</title>
     <!-- <link rel="stylesheet" href="/style.css"> -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
     <style>
         ul {
             padding: 8px 12px;
@@ -17,7 +20,8 @@
             color: rgb(212, 64, 212);
             background-color: rgb(194, 213, 232);
         }
-        .btn1{
+
+        .btn1 {
             padding: 10px 16px;
             background-color: rgb(214, 75, 214);
             color: white;
@@ -25,8 +29,31 @@
             border-radius: 5px;
             transition: all .2s ease-in-out;
         }
-        .btn1:hover{
+
+        .btn1:hover {
             background-color: rgb(214, 75, 214);
+            transform: scale(1.05);
+        }
+        a{
+            padding: 5px;
+            font-size: 20px;
+            color: blueviolet;
+        }
+        a:hover{
+            background-color: rgb(203, 74, 199);
+            color: white;
+            border-radius: 5px;
+        }
+            .btn2 {
+            padding: 10px 16px;
+            background-color: rgb(103, 4, 103);
+            font-weight: 700;
+            border: 1px solid rgb(243, 243, 243);
+            transition: all .2s ease-in-out;
+        }
+
+        .btn2:hover {
+            background-color: rgb(223, 128, 223);
             transform: scale(1.05);
         }
     </style>
@@ -50,13 +77,35 @@
     <header class="h-screen flex items-center mx-40 justify-around">
         <div class="w-1/2">
             <div>
-                <h1  class="text-4xl font-bold text-slate-800">Hello, I'm Antina</h1>
-                <p class="my-5">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Error nobis officiis atque. Delectus, abperspiciatis eveniet eum, ad fuga dolore rerum dolorum obcaecati, cupiditate ex.</p>
+                <h1 class="text-4xl font-bold text-slate-800">Hello, I'm Antina</h1>
+                <p class="my-5">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Error nobis officiis atque.
+                    Delectus, abperspiciatis eveniet eum, ad fuga dolore rerum dolorum obcaecati, cupiditate ex.</p>
                 <button class="btn1">Say Hello</button>
             </div>
             <div></div>
         </div>
-        <img class="w-80 bg-white" src="/antinachak.JPG" alt="">
+        <img class="w-80 bg-white" src="./antinachak.JPG" alt="">
     </header>
+    <!-- about section -->
+    <div class="main max-w-5xl mx-auto flex items-center justify-between p-20 bg-slate-100 shadow-2xl rounded-md">
+        <div class="child1 w-1/2 relative">
+            <img src="./antinachak.JPG" alt="">
+            <div class="absolute -bottom-5 left-20 bg-white p-2 shadow-xl">
+                <a href=""><i class="fa-brands fa-facebook"></i></a>
+                <a href=""><i class="fa-brands fa-twitter"></i></a>
+                <a href=""><i class="fa-brands fa-instagram"></i></a>
+                <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                <a href=""><i class="fa-brands fa-wordpress"></i></a>
+            </div>
+        </div>
+        <div class="child2 w-1/2">
+            <h1 class="text-3xl font-bold">I'm a professional Web Designer</h1>
+            <p class="text-slate-500 my-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim tempora ea obcaecati cumque odio ab
+                pariatur minima, sint iste minus.</p>
+            <button class="btn1">My Project</button>
+            <button class="btn2"><i class="fa-solid fa-download"></i>Download CV</button>
+        </div>
+    </div>
 </body>
+
 </html>
